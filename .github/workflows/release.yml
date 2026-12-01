@@ -15,8 +15,8 @@ jobs:
     outputs:
       tag: ${{ steps.tagpr.outputs.tag }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/create-github-app-token@v2
+      - uses: actions/checkout@v7
+      - uses: actions/create-github-app-token@v3
         id: app-token
         with:
           app-id: 1053852
@@ -42,8 +42,8 @@ jobs:
       contents: read
       id-token: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version-file: '.node-version'
           registry-url: 'https://registry.npmjs.org'
