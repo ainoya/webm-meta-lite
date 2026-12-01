@@ -1,5 +1,10 @@
 # Changelog
 
+## [v1.0.12](https://github.com/ainoya/webm-meta-lite/compare/v1.0.11...v1.0.12) - 2026-12-01
+
+- Update all dependencies by @renovate[bot] in https://github.com/ainoya/webm-meta-lite/pull/43
+- ci: add Node.js 26.x to test matrix by @ainoya in https://github.com/ainoya/webm-meta-lite/pull/45
+
 ## [v1.0.11](https://github.com/ainoya/webm-meta-lite/compare/v1.0.10...v1.0.11) - 2026-11-01
 
 - chore(renovate): batch updates into one monthly PR by @ainoya in https://github.com/ainoya/webm-meta-lite/pull/41
